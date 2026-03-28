@@ -1,0 +1,64 @@
+:root {
+    --black: #111111;
+    --white: #ffffff;
+    --accent: #c4956a;
+    --border: #e0e0da;
+}
+.contact-and-address {
+    padding: 10px;
+    margin: 10px 20px 10px 20px;
+    background-color: rgb(231, 230, 230);
+}
+.info {
+    display: flex;
+    text-align: center;
+    justify-content: space-around;
+    gap: 20px;
+}
+.opening-hours, h3 {
+    display: flex;
+    justify-content: center;
+}
+input {
+    padding: 10px;
+    height: 25px;
+    width: 400px;
+    border: solid, var(--border), 1px;
+}
+textarea {
+    height: 170px;
+    width: 500px;
+    border: 1px, solid, var(--border);
+}
+.all-forms {
+    display: flex;
+    align-self: center;
+    justify-content: space-around;
+    gap: 15px;
+}
+.all-forms button {
+    padding: 15px 30px 15px 30px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    background: var(--black);
+    color: var(--white);
+    border: none;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 100;
+}
+.all-forms button:hover {
+    background: var(--accent); 
+    cursor: pointer; 
+    line-height: 1; 
+    transition-duration: 0.4ms;
+}
+
+
+@media (max-width: 768px) {
+    input { width: 100%; max-width: 400px; }
+    .all-forms { flex-direction: column; align-self: center; gap: 15px; }
+    .all-forms button { width: 100%; max-width: 200px; }
+    .info,
+    .contact-info { flex-direction: row; flex-wrap: wrap; align-self: center; gap: 1.5rem; }
+}
